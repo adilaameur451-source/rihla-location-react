@@ -15,7 +15,7 @@ main {
 }
 header,
 button,
-b,
+.brand,
 .line,
 .bottom,
 .spec,
@@ -29,13 +29,13 @@ header {
   height: 84px;
   gap: 32px;
 }
-b {
+.brand {
   margin-right: auto;
   font-size: 34px;
   letter-spacing: -2px;
   gap: 6px;
 }
-b svg {
+.brand svg {
   color: #da5121;
   width: 35px;
   height: 35px;
@@ -247,7 +247,7 @@ dialog h2 {
   label {
     border: none !important;
   }
-  header a {
+  header a:not(.brand) {
     display: none;
   }
 }

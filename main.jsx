@@ -116,12 +116,12 @@ function App() {
     );
   }
   return (
-    <main>
+    <main id="accueil">
       <header>
-        <b>
+        <a className="brand" href="#accueil" aria-label="Rihla – Accueil">
           <Route />
           rihla
-        </b>
+        </a>
         <a href="#flotte">Nos voitures</a>
         <a href="#guide">Comment ça marche ?</a>
         <button onClick={() => open(null)}>
